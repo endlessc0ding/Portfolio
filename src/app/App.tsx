@@ -1,14 +1,17 @@
-import { Header } from "@/widgets/Header/Header"
+import { Banner } from "@/widgets/Banner/Banner";
+import { Header } from "@/widgets/Header/Header";
 
 type AppProps = {
-  classNames?: string
-}
+  classNames?: string;
+};
 
 export const App = ({ classNames }: AppProps) => {
   return (
     <div className={[classNames].filter(Boolean).join(' ')}>
       <Header />
-      <main>Main</main>
+      <main>
+        <Banner />
+      </main>
     </div>
-  )
-}
+  );
+};
