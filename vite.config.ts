@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     svgr({
       svgrOptions: { exportType: 'default' },
-      include: '**/*.svg',
+      include: '**/*.svg?react',
     }),
   ],
   resolve: {
