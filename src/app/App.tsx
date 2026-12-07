@@ -1,10 +1,11 @@
 import { Banner } from '@/widgets/Banner/Banner';
 import { Header } from '@/widgets/Header/Header';
+import { Projects } from '@/widgets/Projects/Projects';
 import { Skills } from '@/widgets/Skills/Skills';
 
-type AppProps = {
+interface AppProps {
   classNames?: string;
-};
+}
 
 export const App = ({ classNames }: AppProps) => {
   return (
@@ -13,6 +14,7 @@ export const App = ({ classNames }: AppProps) => {
       <main>
         <Banner />
         <Skills />
+        <Projects />
       </main>
     </div>
   );

@@ -15,9 +15,9 @@ import Github from '@/shared/assets/skills/github.svg?react';
 import { AppIcon } from '@/shared/ui/AppIcon/AppIcon';
 import { AppTitle } from '@/shared/ui/AppTitle/AppTitle';
 
-type SkillsProps = {
+interface SkillsProps {
   className?: string;
-};
+}
 
 const skillsItems: ComponentType<SVGProps<SVGSVGElement>>[] = [
   Html,

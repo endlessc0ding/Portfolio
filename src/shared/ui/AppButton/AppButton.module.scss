@@ -1,0 +1,17 @@
+.appButton {
+  cursor: pointer;
+}
+
+.clear {
+  margin: 0;
+  padding: 8px 20px;
+  background: none;
+  color: inherit;
+  border: none;
+
+  transition: color linear 0.3s;
+
+  &:hover {
+    color: red;
+  }
+}

@@ -1,0 +1,23 @@
+.tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.works {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.workItem {
+  background: gray;
+  border-radius: 25px;
+}
+
+.worksItemImg {
+  border-radius: 25px 25px 0 0;
+  width: 375px;
+  height: 260px;
+}

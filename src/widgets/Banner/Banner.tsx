@@ -1,13 +1,13 @@
-import s from "./Banner.module.scss";
-import Avatar from "@/shared/assets/ava.jpg";
+import s from './Banner.module.scss';
+import Avatar from '@/shared/assets/ava.jpg';
 
-type BannerProps = {
+interface BannerProps {
   classNames?: string;
-};
+}
 
 export const Banner = ({ classNames }: BannerProps) => {
   return (
-    <section className={[s.banner, classNames].filter(Boolean).join(" ")}>
+    <section className={[s.banner, classNames].filter(Boolean).join(' ')}>
       <div>
         <p>Hi, I'm VI</p>
         <h1>Front-End Developer</h1>
