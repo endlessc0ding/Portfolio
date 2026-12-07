@@ -7,7 +7,7 @@
 
 .works {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(373px, 1fr));
   gap: 24px;
 }
 
@@ -20,4 +20,14 @@
   border-radius: 25px 25px 0 0;
   width: 375px;
   height: 260px;
+}
+.content {
+  padding: 25px;
+  // display: flex;
+  // flex-direction: column;
+  // gap: 16px;
+}
+.links {
+  display: flex;
+  justify-content: space-between;
 }

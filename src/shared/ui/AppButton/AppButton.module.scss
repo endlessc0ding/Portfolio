@@ -9,9 +9,9 @@
   color: inherit;
   border: none;
 
-  transition: color linear 0.3s;
+  transition: transform linear 0.3s;
 
   &:hover {
-    color: red;
+    transform: scale(1.2);
   }
 }

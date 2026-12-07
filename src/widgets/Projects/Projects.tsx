@@ -2,6 +2,7 @@ import { AppTitle } from '@/shared/ui/AppTitle/AppTitle';
 import s from './Projects.module.scss';
 import { AppButton } from '@/shared/ui/AppButton/AppButton';
 import PortfolioImage from '@/shared/assets/projects/portfolioImage.png';
+import { AppLink } from '@/shared/ui/AppLink/AppLink';
 
 interface ProjectsProps {
   classNames?: string;
@@ -19,11 +20,12 @@ const worksList = [
     id: '1',
     imageUrl: PortfolioImage,
     title: 'Portfolio',
-    techStack: ['html', 'sass', 'vite', 'react'],
+    techStack: ['HTML', 'Sass', 'Vite', 'React'],
     livePreview: 'https://github.com/endlessc0ding',
     viewCode: 'https://github.com/endlessc0ding',
   },
 ];
+
 export const Projects = ({ classNames }: ProjectsProps) => {
   return (
     <section className={[s.$projects, classNames].filter(Boolean).join(' ')}>
@@ -41,23 +43,26 @@ export const Projects = ({ classNames }: ProjectsProps) => {
           return (
             <div key={id + i} className={s.workItem}>
               <img className={s.worksItemImg} alt={title} src={imageUrl} />
-              <AppTitle title={title} Tag="h3" />
-              <p>
-                <span>Teach Stack:</span>
-                <span> {techStack.join(', ')}</span>
-              </p>
-              <div>
-                <a href={livePreview} target="_blank">
-                  Preview
-                </a>
-                <a href={viewCode} target="_blank">
-                  Code
-                </a>
+              <div className={s.content}>
+                <AppTitle title={title} Tag="h3" />
+                <p>
+                  <span>Teach Stack:</span>
+                  <span> {techStack.join(', ')}</span>
+                </p>
+                <div className={s.links}>
+                  <AppLink to={livePreview} target="_blank">
+                    Preview
+                  </AppLink>
+                  <AppLink to={viewCode} target="_blank">
+                    Code
+                  </AppLink>
+                </div>
               </div>
             </div>
           );
         })}
       </div>
+      <a href=""></a>
     </section>
   );
 };

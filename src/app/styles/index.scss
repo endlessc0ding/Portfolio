@@ -1,0 +1,30 @@
+@use './variables.scss';
+@use './themes/dark.scss';
+@use './themes/light.scss';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root,
+.app {
+  background: var(--bg);
+  color: var(--text);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+main {
+  padding: var(--height-header) 20px 0 20px;
+
+  width: 100%;
+  max-width: var(--width-laptop);
+  margin: 0 auto;
+}
+section {
+  padding: var(--height-header) 0 50px;
+}

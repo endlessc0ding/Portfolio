@@ -1,16 +1,27 @@
+import { AppButton } from '@/shared/ui/AppButton/AppButton';
 import { Banner } from '@/widgets/Banner/Banner';
 import { Header } from '@/widgets/Header/Header';
 import { Projects } from '@/widgets/Projects/Projects';
 import { Skills } from '@/widgets/Skills/Skills';
+import { useState } from 'react';
 
 interface AppProps {
   classNames?: string;
 }
 
 export const App = ({ classNames }: AppProps) => {
+  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
   return (
-    <div className={[classNames].filter(Boolean).join(' ')}>
-      <Header />
+    <div className={[`${theme}`, `app`, classNames].filter(Boolean).join(' ')}>
+      <Header
+        btn={
+          <AppButton
+            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+          >
+            Theme
+          </AppButton>
+        }
+      />
       <main>
         <Banner />
         <Skills />
