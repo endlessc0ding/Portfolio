@@ -1,6 +1,7 @@
 import { AppButton } from '@/shared/ui/AppButton/AppButton';
 import { Banner } from '@/widgets/Banner/Banner';
 import { Contacts } from '@/widgets/Contacts/Contacts';
+import { Footer } from '@/widgets/Footer/Footer';
 import { Header } from '@/widgets/Header/Header';
 import { Projects } from '@/widgets/Projects/Projects';
 import { Skills } from '@/widgets/Skills/Skills';
@@ -28,6 +29,7 @@ export const App = ({ classNames }: AppProps) => {
         <Skills />
         <Projects />
         <Contacts />
+        <Footer />
       </main>
     </div>
   );
