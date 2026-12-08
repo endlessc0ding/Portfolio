@@ -1,5 +1,5 @@
-import type { InputHTMLAttributes } from 'react';
-import s from './AppInput.module.scss';
+import type { InputHTMLAttributes } from "react";
+import s from "./AppInput.module.scss";
 
 interface AppInputProps extends InputHTMLAttributes<HTMLInputElement> {
   classNames?: string;
@@ -7,10 +7,10 @@ interface AppInputProps extends InputHTMLAttributes<HTMLInputElement> {
 
 export const AppInput = ({ classNames, ...otherProps }: AppInputProps) => {
   return (
-    <div className={[s.appInputWrapper].filter(Boolean).join(' ')}>
+    <div className={[s.appInputWrapper].filter(Boolean).join(" ")}>
       <input
         {...otherProps}
-        className={[s.appInput, classNames].filter(Boolean).join(' ')}
+        className={[s.appInput, classNames].filter(Boolean).join(" ")}
       />
     </div>
   );

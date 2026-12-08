@@ -1,5 +1,5 @@
-import { Socials } from '../Socials/Socials';
-import s from './Footer.module.scss';
+import { Socials } from "../Socials/Socials";
+import s from "./Footer.module.scss";
 
 interface FooterProps {
   classNames?: string;
@@ -7,7 +7,7 @@ interface FooterProps {
 
 export const Footer = ({ classNames }: FooterProps) => {
   return (
-    <footer className={[s.footer, classNames].filter(Boolean).join(' ')}>
+    <footer className={[s.footer, classNames].filter(Boolean).join(" ")}>
       <p>{`All Rights Reserved ${new Date().getFullYear()}`}</p>
       <Socials />
     </footer>
