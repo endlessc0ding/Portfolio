@@ -1,4 +1,9 @@
 :root {
+  /* Fonts */
+  --font-sans:
+    "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Альтернативный / акцентный */
+  --font-display: "DM Sans", system-ui, sans-serif;
   /* Sizes */
   --width-laptop: 1440px;
 
@@ -9,6 +14,7 @@
   /* Z-index */
   --z-index-header: 1000;
 
-  /* Delay */
-  --transition-delay: 0.3s;
+  /* Duration */
+  --duration-fast: 0.15s;
+  --duration-base: 0.25s;
 }

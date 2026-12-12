@@ -1,1 +1,18 @@
-.appLink {}
+.appLink {
+  padding: 10px 20px;
+  color: inherit;
+
+  &.clear {
+    text-decoration: none;
+    transition: color var(--duration-fast) ease-out;
+    &:hover {
+      color: var(--color-accented);
+    }
+  }
+  &.underline {
+    transition: color var(--duration-fast) ease-out;
+    &:hover {
+      color: var(--color-accented);
+    }
+  }
+}

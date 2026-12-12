@@ -1,34 +1,34 @@
-import { AppTitle } from '@/shared/ui/AppTitle/AppTitle';
-import s from './Projects.module.scss';
-import { AppButton } from '@/shared/ui/AppButton/AppButton';
-import PortfolioImage from '@/shared/assets/projects/portfolioImage.png';
-import { AppLink } from '@/shared/ui/AppLink/AppLink';
+import { AppTitle } from "@/shared/ui/AppTitle/AppTitle";
+import s from "./Projects.module.scss";
+import { AppButton } from "@/shared/ui/AppButton/AppButton";
+import PortfolioImage from "@/shared/assets/projects/portfolioImage.png";
+import { AppLink } from "@/shared/ui/AppLink/AppLink";
 
 interface ProjectsProps {
   classNames?: string;
 }
 const tabsList = [
-  'All',
-  'React',
-  'Vue',
-  'React Native',
-  'Node JS',
+  "All",
+  "React",
+  "Vue",
+  "React Native",
+  "Node JS",
   // 'Next', "Nuxt"
 ];
 const worksList = [
   {
-    id: '1',
+    id: "1",
     imageUrl: PortfolioImage,
-    title: 'Portfolio',
-    techStack: ['HTML', 'Sass', 'Vite', 'React'],
-    livePreview: 'https://github.com/endlessc0ding',
-    viewCode: 'https://github.com/endlessc0ding',
+    title: "Portfolio",
+    techStack: ["HTML", "Sass", "Vite", "React"],
+    livePreview: "https://github.com/endlessc0ding",
+    viewCode: "https://github.com/endlessc0ding",
   },
 ];
 
 export const Projects = ({ classNames }: ProjectsProps) => {
   return (
-    <section className={[s.$projects, classNames].filter(Boolean).join(' ')}>
+    <section className={[s.$projects, classNames].filter(Boolean).join(" ")}>
       <AppTitle title="Projects" />
       <div className={s.tabs}>
         {tabsList.map((tabsItem) => (
@@ -47,13 +47,13 @@ export const Projects = ({ classNames }: ProjectsProps) => {
                 <AppTitle title={title} Tag="h3" />
                 <p>
                   <span>Teach Stack:</span>
-                  <span> {techStack.join(', ')}</span>
+                  <span> {techStack.join(", ")}</span>
                 </p>
                 <div className={s.links}>
-                  <AppLink to={livePreview} target="_blank">
-                    Preview
+                  <AppLink variant="underline" to={livePreview} target="_blank">
+                    Live Preview
                   </AppLink>
-                  <AppLink to={viewCode} target="_blank">
+                  <AppLink variant="underline" to={viewCode} target="_blank">
                     Code
                   </AppLink>
                 </div>
