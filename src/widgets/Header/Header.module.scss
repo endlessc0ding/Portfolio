@@ -1,20 +1,21 @@
 .header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: var(--header-bg);
+}
+.container {
   display: flex;
   justify-content: space-between;
   align-items: center;
 
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-
   padding: 0 20px;
   width: 100%;
   max-width: var(--width-laptop);
+  margin: 0 auto;
   height: var(--height-header);
   z-index: var(--z-index-header);
-
-  background: var(--header-bg);
 }
 
 .nav {
