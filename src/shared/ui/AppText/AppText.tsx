@@ -1,25 +1,23 @@
 import s from "./AppText.module.scss";
 type AppTextTagName = "p" | "span";
-type AppTextSize = "h2" | "l" | "m" | "s";
+type AppTextSize = "h0" | "h3" | "l" | "m" | "s";
 
 interface AppTextProps {
   text: string;
   TagName?: AppTextTagName;
-  AppTextSize?: AppTextSize;
+  size?: AppTextSize;
   classNames?: string;
 }
 
 export const AppText = ({
   text,
   TagName = "p",
-  AppTextSize = "s",
+  size = "s",
   classNames,
 }: AppTextProps) => {
   return (
     <TagName
-      className={[s.appText, s[AppTextSize], classNames]
-        .filter(Boolean)
-        .join(" ")}
+      className={[s.appText, s[size], classNames].filter(Boolean).join(" ")}
     >
       {text}
     </TagName>

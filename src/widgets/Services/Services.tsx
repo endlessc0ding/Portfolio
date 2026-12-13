@@ -65,10 +65,10 @@ export const Services = ({ classNames }: ServicesProps) => {
     <section className={[s.services, classNames].filter(Boolean).join(" ")}>
       <AppTitle title={"Price"} />
       <div className={s.servicesList}>
-        {solutionsList.map((solution) => {
+        {solutionsList.map((solution, i) => {
           const { id, name, price, description, capabilities } = solution;
           return (
-            <div key={id} className={s.servicesListItem}>
+            <div key={id + i} className={s.servicesListItem}>
               <div className={s.title}>{name}</div>
               <div className={s.price}>{price}</div>
               <div className={s.text}>{description}</div>

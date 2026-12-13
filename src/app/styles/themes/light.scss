@@ -6,9 +6,10 @@
 
   --header-bg: rgba(255, 255, 255, 0.97);
   --color-card: rgba(255, 255, 255, 1);
+
+  --card-shadow: 2px 2px 100px 0px rgba(0, 0, 0, 0.2);
   --linear-gradient: linear-gradient(
-    90deg,
-    rgba(19, 176, 245, 1) 3%,
-    rgba(230.56, 15.37, 170.31, 1) 100%
+    rgba(230.56, 15.37, 170.31, 1) 3%,
+    rgba(19, 176, 245, 1) 100%
   );
 }
