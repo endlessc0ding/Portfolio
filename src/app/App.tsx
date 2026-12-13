@@ -1,4 +1,5 @@
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
+import { AppContainer } from "@/shared/ui/AppContainer/AppContainer";
 import { Banner } from "@/widgets/Banner/Banner";
 import { Contacts } from "@/widgets/Contacts/Contacts";
 import { Footer } from "@/widgets/Footer/Footer";
@@ -25,14 +26,14 @@ export const App = ({ classNames }: AppProps) => {
           </AppButton>
         }
       />
-      <main>
+      <AppContainer TagName="main">
         <Banner />
         <Skills />
         <Projects />
         <Services />
         <Contacts />
         <Footer />
-      </main>
+      </AppContainer>
     </div>
   );
 };

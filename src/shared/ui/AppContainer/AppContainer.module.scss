@@ -1,0 +1,12 @@
+.appContainer {
+  width: 100%;
+  max-width: var(--width-laptop);
+  margin: 0 auto;
+
+  &.tagNameMain {
+    padding: var(--height-header) var(--indent-laptop) 0 var(--indent-laptop);
+  }
+  &.tagNameDiv {
+    padding: 0 var(--indent-laptop);
+  }
+}

@@ -1,6 +1,6 @@
 import { AppTitle } from '@/shared/ui/AppTitle/AppTitle';
 import s from './Contacts.module.scss';
-import { AppInput } from '@/shared/ui/AppInput';
+import { AppInput } from '@/shared/ui/AppInput/AppInput';
 import { AppButton } from '@/shared/ui/AppButton/AppButton';
 
 interface ContactsProps {
