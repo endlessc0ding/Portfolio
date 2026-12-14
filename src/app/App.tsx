@@ -1,3 +1,5 @@
+import { MainPage } from "@/pages/MainPage/MainPage";
+import { routesConfig } from "@/shared/config/routesConfig";
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
 import { AppContainer } from "@/shared/ui/AppContainer/AppContainer";
 import { Banner } from "@/widgets/Banner/Banner";
@@ -8,6 +10,7 @@ import { Projects } from "@/widgets/Projects/Projects";
 import { Services } from "@/widgets/Services/Services";
 import { Skills } from "@/widgets/Skills/Skills";
 import { useEffect, useState } from "react";
+import { Route, Routes } from "react-router";
 
 interface AppProps {
   classNames?: string;
@@ -29,13 +32,14 @@ export const App = ({ classNames }: AppProps) => {
     <div className={[`${theme}`, `app`, classNames].filter(Boolean).join(" ")}>
       <Header btn={<AppButton onClick={changeTheme}>Theme</AppButton>} />
       <AppContainer TagName="main">
-        <Banner />
-        <Skills />
-        <Projects />
-        <Services />
-        <Contacts />
-        <Footer />
+        <Routes>
+          {routesConfig.map((route, i) => {
+            const { path, element, name } = route;
+            return <Route key={name + i} path={path} element={element} />;
+          })}
+        </Routes>
       </AppContainer>
+      <Footer />
     </div>
   );
 };

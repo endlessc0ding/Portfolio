@@ -5,6 +5,7 @@ import { AppNavLink } from "@/shared/ui/AppNavLink/AppNavLink";
 import { AppContainer } from "@/shared/ui/AppContainer/AppContainer";
 import { useTranslation } from "react-i18next";
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
+import { routesConfig } from "@/shared/config/routesConfig";
 
 type HeaderProps = {
   btn: ReactNode;
@@ -29,10 +30,11 @@ export const Header = ({ btn, classNames }: HeaderProps) => {
           </AppButton>
         </div>
         <nav className={s.nav}>
-          {navLinks.map((nL, i) => {
+          {routesConfig.map((route, i) => {
+            const { path, name } = route;
             return (
-              <li key={i + nL}>
-                <AppNavLink to="/">{t(nL)}</AppNavLink>
+              <li key={i + name}>
+                <AppNavLink to={path}>{t(name)}</AppNavLink>
               </li>
             );
           })}

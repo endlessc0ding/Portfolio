@@ -1,3 +1,4 @@
+import { AppContainer } from "@/shared/ui/AppContainer/AppContainer";
 import { Socials } from "../Socials/Socials";
 import s from "./Footer.module.scss";
 
@@ -8,8 +9,10 @@ interface FooterProps {
 export const Footer = ({ classNames }: FooterProps) => {
   return (
     <footer className={[s.footer, classNames].filter(Boolean).join(" ")}>
-      <p>{`All Rights Reserved ${new Date().getFullYear()}`}</p>
-      <Socials />
+      <AppContainer classNames={s.container}>
+        <p>{`All Rights Reserved ${new Date().getFullYear()}`}</p>
+        <Socials />
+      </AppContainer>
     </footer>
   );
 };
