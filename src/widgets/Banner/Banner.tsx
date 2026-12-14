@@ -14,8 +14,8 @@ export const Banner = ({ classNames }: BannerProps) => {
     <section className={[s.banner, classNames].filter(Boolean).join(" ")}>
       <div>
         <AppText text={t("Hi, I'm VI")} size="h0" />
-        <AppTitle title={"Front-End Developer"} Tag="h1" />
-        <AppText text={"I build things for web"} size="h3" />
+        <AppTitle title={t("Front-End Developer")} Tag="h1" />
+        <AppText text={t("I build things for you")} size="h3" />
       </div>
       <div className={s.wrapper}>
         <img className={s.ava} src={Avatar} alt="Avatar" />
