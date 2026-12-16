@@ -9,9 +9,9 @@
   color: var(--color-text-secondary);
   border: none;
 
-  transition: transform linear 0.3s;
+  transition: all linear var(--duration-fast);
 
   &:hover {
-    transform: scale(1.2);
+    color: rgba(19, 176, 245, 1);
   }
 }

@@ -32,11 +32,13 @@ export const Header = ({ btn, classNames }: HeaderProps) => {
         <nav className={s.nav}>
           {routesConfig.map((route, i) => {
             const { path, name } = route;
-            return (
-              <li key={i + name}>
-                <AppNavLink to={path}>{t(name)}</AppNavLink>
-              </li>
-            );
+            if (route.path !== "*") {
+              return (
+                <li key={i + name}>
+                  <AppNavLink to={path}>{t(name)}</AppNavLink>
+                </li>
+              );
+            }
           })}
         </nav>
       </AppContainer>

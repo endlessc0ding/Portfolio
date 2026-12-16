@@ -5,6 +5,10 @@
 
   &.tagNameMain {
     padding: var(--height-header) var(--indent-laptop) 0 var(--indent-laptop);
+    min-height: calc(100vh - var(--height-footer));
+
+    display: flex;
+    flex-direction: column;
   }
   &.tagNameDiv {
     padding: 0 var(--indent-laptop);
