@@ -14,4 +14,11 @@
   &:hover {
     color: rgba(19, 176, 245, 1);
   }
+
+  &.active {
+    color: transparent;
+    background: var(--linear-gradient-90);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
 }

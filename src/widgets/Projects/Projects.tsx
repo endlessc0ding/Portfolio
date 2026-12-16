@@ -3,18 +3,15 @@ import s from "./Projects.module.scss";
 import { AppButton } from "@/shared/ui/AppButton/AppButton";
 import PortfolioImage from "@/shared/assets/projects/portfolioImage.png";
 import { AppLink } from "@/shared/ui/AppLink/AppLink";
+import { AppText } from "@/shared/ui/AppText/AppText";
+import { useState } from "react";
 
 interface ProjectsProps {
   classNames?: string;
 }
-const tabsList = [
-  "All",
-  "React",
-  "Vue",
-  "React Native",
-  "Node JS",
-  // 'Next', "Nuxt"
-];
+const tabsList = ["All", "React", "Vue", "React Native", "Node JS"] as const;
+// 'Next', "Nuxt","Electrone",
+
 const worksList = [
   {
     id: "1",
@@ -25,14 +22,22 @@ const worksList = [
     viewCode: "https://github.com/endlessc0ding",
   },
 ];
+type TabListType = (typeof tabsList)[number];
 
 export const Projects = ({ classNames }: ProjectsProps) => {
+  const [tab, setTab] = useState<TabListType>("All");
   return (
     <section className={[s.$projects, classNames].filter(Boolean).join(" ")}>
       <AppTitle title="Projects" />
       <div className={s.tabs}>
         {tabsList.map((tabsItem) => (
-          <AppButton key={tabsItem}>{tabsItem}</AppButton>
+          <AppButton
+            active={tab === tabsItem}
+            onClick={() => setTab(tabsItem)}
+            key={tabsItem}
+          >
+            {tabsItem}
+          </AppButton>
         ))}
       </div>
 
@@ -46,7 +51,11 @@ export const Projects = ({ classNames }: ProjectsProps) => {
               <div className={s.content}>
                 <AppTitle title={title} Tag="h3" />
                 <p>
-                  <span>Teach Stack:</span>
+                  <AppText
+                    text={"Teach Stack:"}
+                    TagName="span"
+                    colorType="secondary"
+                  />
                   <span> {techStack.join(", ")}</span>
                 </p>
                 <div className={s.links}>

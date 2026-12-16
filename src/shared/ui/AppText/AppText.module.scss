@@ -1,12 +1,16 @@
 .appText {
+  &.primary {
+    color: var(--color-text-primary);
+  }
+  &.secondary {
+    color: var(--color-text-secondary);
+  }
   &.h0 {
     font-size: var(--font-size-h0);
-    color: var(--color-text-secondary);
     font-weight: 700;
   }
   &.h3 {
     font-size: var(--font-size-h3);
-    color: var(--color-text-secondary);
     font-weight: 700;
   }
 }
