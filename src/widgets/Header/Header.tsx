@@ -11,7 +11,7 @@ type HeaderProps = {
   btn: ReactNode;
   classNames?: string;
 };
-const navLinks = ["Home", "Projects", "Services", "Contacts"];
+
 export const Header = ({ btn, classNames }: HeaderProps) => {
   const { t, i18n } = useTranslation();
   return (

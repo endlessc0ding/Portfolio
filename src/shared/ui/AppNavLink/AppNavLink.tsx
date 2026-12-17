@@ -1,9 +1,11 @@
 import { NavLink, type NavLinkProps } from "react-router";
 import s from "./AppNavLink.module.scss";
+import type { RoutePaths } from "@/shared/config/routesConfig";
 
 type AppNavLinkVariant = "clear" | "underline";
 interface AppNavLinkProps extends NavLinkProps {
   variant?: AppNavLinkVariant;
+  to: RoutePaths;
   classNames?: string;
 }
 

@@ -7,7 +7,7 @@
 
 .works {
   display: grid;
-  grid-template-columns: repeat(3, minmax(373px, 1fr));
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
   gap: 24px;
 }
 
@@ -30,4 +30,21 @@
 .links {
   display: flex;
   justify-content: space-between;
+}
+@media (max-width: 930px) {
+  .works {
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+  }
+  .workItem:nth-child(n + 5) {
+    display: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .works {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .workItem:nth-child(n + 3) {
+    display: none;
+  }
 }
