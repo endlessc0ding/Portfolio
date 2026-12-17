@@ -7,9 +7,7 @@ import "../config/I18n/i18n";
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
-      <Suspense fallback={<div>{"Loading..."}</div>}>
-        <App />
-      </Suspense>
+      <App />
     </BrowserRouter>
   </StrictMode>
 );
