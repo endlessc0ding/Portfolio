@@ -25,7 +25,7 @@ import { AppIcon } from "@/shared/ui/AppIcon/AppIcon";
 import { AppTitle } from "@/shared/ui/AppTitle/AppTitle";
 
 interface SkillsProps {
-  className?: string;
+  classNames?: string;
 }
 
 const skillsItems: ComponentType<SVGProps<SVGSVGElement>>[] = [
@@ -51,8 +51,8 @@ const skillsItems: ComponentType<SVGProps<SVGSVGElement>>[] = [
   // Ts,
 ];
 
-export const Skills = ({ className }: SkillsProps) => (
-  <section className={[s.skills, className].filter(Boolean).join(" ")}>
+export const Skills = ({ classNames }: SkillsProps) => (
+  <section className={[s.skills, classNames].filter(Boolean).join(" ")}>
     <AppTitle title="My Tech Stack" />
     <div className={s.list}>
       {skillsItems.map((Skill, i) => (

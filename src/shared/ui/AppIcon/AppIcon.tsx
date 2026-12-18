@@ -1,11 +1,11 @@
-import type { ComponentType, SVGProps } from 'react';
-import s from './AppIcon.module.scss';
+import type { ComponentType, SVGProps } from "react";
+import s from "./AppIcon.module.scss";
 
 interface AppIconProps {
   Svg: ComponentType<SVGProps<SVGSVGElement>>;
-  className?: string;
+  classNames?: string;
 }
 
-export const AppIcon = ({ Svg, className }: AppIconProps) => (
-  <Svg className={[s.appIcon, className].filter(Boolean).join(' ')} />
+export const AppIcon = ({ Svg, classNames }: AppIconProps) => (
+  <Svg className={[s.appIcon, classNames].filter(Boolean).join(" ")} />
 );

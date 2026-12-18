@@ -1,0 +1,36 @@
+.servicesList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.servicesItem {
+  background: var(--color-card);
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+}
+
+.price {
+  text-align: center;
+}
+
+.title {
+  text-align: center;
+}
+
+.description {
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .servicesList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .servicesList {
+    grid-template-columns: 1fr;
+  }
+}

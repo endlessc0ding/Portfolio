@@ -84,16 +84,18 @@ const worksList: WorkItemType[] = [
 export const Projects = ({ classNames }: ProjectsProps) => {
   const [tab, setTab] = useState<TabListType>("All");
   return (
-    <section className={[s.$projects, classNames].filter(Boolean).join(" ")}>
+    <section className={[s.projects, classNames].filter(Boolean).join(" ")}>
       <AppTitle title="Projects" />
-      <div className={s.tabs}>
-        {tabsList.map((tabsItem) => (
+      <div className={s.tabs} role="tablist">
+        {tabsList.map((tabItem) => (
           <AppButton
-            active={tab === tabsItem}
-            onClick={() => setTab(tabsItem)}
-            key={tabsItem}
+            key={tabItem}
+            active={tab === tabItem}
+            onClick={() => setTab(tabItem)}
+            role="tab"
+            aria-selected={tab === tabItem}
           >
-            {tabsItem}
+            {tabItem}
           </AppButton>
         ))}
       </div>
@@ -103,17 +105,19 @@ export const Projects = ({ classNames }: ProjectsProps) => {
           .filter(
             (workItem) => tab === "All" || workItem.techStack.includes(tab)
           )
-          .map((workItem, i) => {
+          .map((workItem) => {
             const { id, title, imageUrl, techStack, livePreview, viewCode } =
               workItem;
             return (
-              <div key={id + i} className={s.workItem}>
-                <img className={s.worksItemImg} alt={title} src={imageUrl} />
+              <article key={id} className={s.workItem}>
+                <div className={s.imageWrapper}>
+                  <img className={s.worksItemImg} alt={title} src={imageUrl} />
+                </div>
                 <div className={s.content}>
                   <AppTitle title={title} Tag="h3" />
                   <p>
                     <AppText
-                      text={"Teach Stack:"}
+                      text={"Tech Stack:"}
                       TagName="span"
                       colorType="secondary"
                     />
@@ -132,11 +136,10 @@ export const Projects = ({ classNames }: ProjectsProps) => {
                     </AppLink>
                   </div>
                 </div>
-              </div>
+              </article>
             );
           })}
       </div>
-      <a href=""></a>
     </section>
   );
 };

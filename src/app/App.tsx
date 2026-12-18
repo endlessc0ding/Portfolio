@@ -19,14 +19,14 @@ export const App = ({ classNames }: AppProps) => {
   useEffect(() => {
     const localTheme = localStorage.getItem(LOCAL_STORAGE_THEME_KEY) || "dark";
     setTheme(localTheme as ThemeType);
-    document.body.className = "dark";
+    document.body.classNames = "dark";
   }, []);
 
   const changeTheme = () => {
     const newTheme = theme === "dark" ? "light" : "dark";
     setTheme(newTheme);
     localStorage.setItem(LOCAL_STORAGE_THEME_KEY, newTheme);
-    document.body.className = newTheme;
+    document.body.classNames = newTheme;
   };
   return (
     <div className={[`${theme}`, `app`, classNames].filter(Boolean).join(" ")}>
