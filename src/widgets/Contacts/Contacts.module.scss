@@ -6,4 +6,8 @@
 form {
   max-width: 532px;
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 16px;
 }

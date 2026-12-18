@@ -2,9 +2,11 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 import s from "./AppButton.module.scss";
 
 type AppButtonVariant = "clear";
+type AppButtonColorType = "primary" | "secondary" | "inverted";
 interface AppButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode;
   variant?: AppButtonVariant;
+  colorType?: AppButtonColorType;
   active?: boolean;
   classNames?: string;
 }
@@ -12,6 +14,7 @@ interface AppButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 export const AppButton = ({
   children,
   variant = "clear",
+  colorType = "primary",
   active = false,
   classNames,
   ...otherProps
@@ -19,7 +22,13 @@ export const AppButton = ({
   return (
     <button
       {...otherProps}
-      className={[s.appButton, s[variant], active && s.active, classNames]
+      className={[
+        s.appButton,
+        s[variant],
+        s[colorType],
+        active && s.active,
+        classNames,
+      ]
         .filter(Boolean)
         .join(" ")}
     >

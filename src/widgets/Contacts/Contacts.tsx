@@ -15,7 +15,9 @@ export const Contacts = ({ classNames }: ContactsProps) => {
         <AppInput />
         <AppInput />
         <AppInput />
-        <AppButton type="submit">Send</AppButton>
+        <AppButton classNames={s.btn} type="submit">
+          {"Send"}
+        </AppButton>
       </form>
     </section>
   );
