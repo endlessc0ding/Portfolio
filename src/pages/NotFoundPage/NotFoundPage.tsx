@@ -11,7 +11,7 @@ export const NotFoundPage = ({ classNames }: NotFoundPageProps) => {
   const { t } = useTranslation();
   return (
     <div className={[s.notFoundPage, classNames].filter(Boolean).join(" ")}>
-      <AppTitle title={t("404")} Tag="h1" />
+      <AppTitle title={t("404")} TagName="h1" />
       <p>{t("Page not found")}</p>
       <AppLink to={"/"}>
         {"<<< "}

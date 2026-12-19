@@ -9,5 +9,12 @@
   "Back-End Developer": "Бэкенд-разработчик",
   "Full-Stack Developer": "Фулстек-разработчик",
   "Hi, I'm VI": "Привет, это  VI",
-  "I build things for you": "Создаю проекты для вас"
+  "I build things for you": "Создаю проекты для вас",
+  "Request submitted": "Заявка отправлена",
+  "Name": "Имя",
+  "E-mail": "Почта",
+  "Phone": "Телефон",
+  "Message": "Сообщение",
+  "Send": "Отправить",
+  "All Rights Reserved": "Все права защищены"
 }

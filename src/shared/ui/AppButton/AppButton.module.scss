@@ -1,24 +1,25 @@
 .appButton {
   cursor: pointer;
-  &.primary {
-    color: var(--color-text-primary);
-  }
-  &.secondary {
-    color: var(--color-text-secondary);
-  }
-  &.inverted {
-    color: var(--color-text-inverted);
-  }
+  transition: all linear var(--duration-fast);
+  
   &.clear {
     margin: 0;
     padding: 12px;
     background: none;
     border: none;
 
-    transition: all linear var(--duration-fast);
+    &.primary {
+      color: var(--color-text-primary);
+    }
+    &.secondary {
+      color: var(--color-text-secondary);
+    }
+    &.inverted {
+      color: var(--color-text-inverted);
+    }
 
     &:hover {
-      color: rgba(19, 176, 245, 1);
+      color: var(--color-accented-button);
     }
 
     &.active {
@@ -26,6 +27,27 @@
       background: var(--linear-gradient-90);
       background-clip: text;
       -webkit-background-clip: text;
+    }
+  }
+
+  &.outlined {
+    padding: 8px 20px;
+    border-radius: 8px;
+    &.primary {
+      color: var(--color-text-primary);
+      border: 2px solid var(--color-text-primary);
+    }
+    &.secondary {
+      color: var(--color-text-secondary);
+      border: 2px solid var(--color-text-secondary);
+    }
+    &.inverted {
+      color: var(--color-text-inverted);
+      border: 2px solid var(--color-text-inverted);
+    }
+    &:hover {
+      color: var(--color-accented-button);
+      border: 2px solid var(--color-accented-button);
     }
   }
 }

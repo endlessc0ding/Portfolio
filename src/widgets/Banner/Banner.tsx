@@ -14,7 +14,7 @@ export const Banner = ({ classNames }: BannerProps) => {
     <section className={[s.banner, classNames].filter(Boolean).join(" ")}>
       <div>
         <AppText text={t("Hi, I'm VI")} size="h0" colorType="secondary" />
-        <AppTitle title={t("Front-End Developer")} Tag="h1" />
+        <AppTitle title={t("Front-End Developer")} TagName="h1" />
         <AppText
           text={t("I build things for you")}
           size="h3"

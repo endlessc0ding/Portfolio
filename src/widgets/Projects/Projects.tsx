@@ -114,7 +114,7 @@ export const Projects = ({ classNames }: ProjectsProps) => {
                   <img className={s.worksItemImg} alt={title} src={imageUrl} />
                 </div>
                 <div className={s.content}>
-                  <AppTitle title={title} Tag="h3" />
+                  <AppTitle title={title} TagName="h3" />
                   <p>
                     <AppText
                       text={"Tech Stack:"}

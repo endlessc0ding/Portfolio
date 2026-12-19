@@ -2,17 +2,21 @@ import s from "./AppTitle.module.scss";
 type AppTitleTag = "h1" | "h2" | "h3";
 interface AppTitleProps {
   title: string;
-  Tag?: AppTitleTag;
+  TagName?: AppTitleTag;
   classNames?: string;
 }
 
-export const AppTitle = ({ title, Tag = "h2", classNames }: AppTitleProps) => {
+export const AppTitle = ({
+  title,
+  TagName = "h2",
+  classNames,
+}: AppTitleProps) => {
   return (
-    <Tag
+    <TagName
       data-text={title}
       className={[s.appTitle, classNames].filter(Boolean).join(" ")}
     >
       {title}
-    </Tag>
+    </TagName>
   );
 };

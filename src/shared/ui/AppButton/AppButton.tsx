@@ -1,7 +1,7 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import s from "./AppButton.module.scss";
 
-type AppButtonVariant = "clear";
+type AppButtonVariant = "clear" | "outlined";
 type AppButtonColorType = "primary" | "secondary" | "inverted";
 interface AppButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode;

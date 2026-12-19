@@ -19,7 +19,7 @@ export const ProjectItem = ({ workItem, classNames }: ProjectItemProps) => {
     >
       <img className={s.worksItemImg} alt={title} src={imageUrl} />
       <div className={s.content}>
-        <AppTitle title={title} Tag="h3" />
+        <AppTitle title={title} TagName="h3" />
         <p>
           <AppText text={"Teach Stack:"} TagName="span" colorType="secondary" />
           <span> {techStack.join(", ")}</span>

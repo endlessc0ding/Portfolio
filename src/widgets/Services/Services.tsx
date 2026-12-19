@@ -70,7 +70,7 @@ export const Services = ({ classNames }: ServicesProps) => {
           const { id, name, price, description, capabilities } = solution;
           return (
             <div key={id + i} className={s.servicesItem}>
-              <AppTitle title={name} Tag="h3" classNames={s.title} />
+              <AppTitle title={name} TagName="h3" classNames={s.title} />
               <div></div>
               <AppText
                 text={price}

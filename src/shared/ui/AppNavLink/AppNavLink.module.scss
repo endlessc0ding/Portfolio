@@ -6,13 +6,13 @@
     text-decoration: none;
     transition: color var(--duration-fast) ease-out;
     &:hover {
-      color: var(--color-accented);
+      color: var(--color-accented-link);
     }
   }
   &.underline {
     transition: color var(--duration-fast) ease-out;
     &:hover {
-      color: var(--color-accented);
+      color: var(--color-accented-link);
     }
   }
 }
